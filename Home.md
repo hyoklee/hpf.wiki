@@ -8,4 +8,6 @@
 
 ## NC4 CLIO
 
-* [Linux](https://hyoklee.github.io/hpf/benchmarks_nc4_clio/)
+* [Linux](https://hyoklee.github.io/hpf/benchmarks_nc4_clio/plots.html)
+* [Mac](https://hyoklee.github.io/hpf/benchmarks_nc4_clio_mac/plots.html)
+* [Windows](https://hyoklee.github.io/hpf/benchmarks_nc4_clio_win/plots.html)
